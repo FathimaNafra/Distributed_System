@@ -1,0 +1,37 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>Microservices Color Dashboard</title> 
+    <style> 
+        body { 
+            font-family: Arial; 
+        } 
+        .container { 
+            display: flex; 
+            flex-wrap: wrap; 
+        } 
+        .block { 
+            width: 150px; 
+            height: 150px; 
+            margin: 10px; 
+            color: white; 
+            font-weight: bold; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+        } 
+    </style> 
+</head> 
+<body> 
+ 
+<h2>Microservices Color Dashboard</h2> 
+ 
+<div class="container"> 
+    {% for item in colors %} 
+        <div class="block" style="background-color: {{ item.color }}"> 
+{{ item.group }} 
+</div> 
+{% endfor %} 
+</div> 
+</body> 
+</html> 
